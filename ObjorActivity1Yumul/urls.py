@@ -25,6 +25,7 @@ urlpatterns = [
 
     path('g/', project, name='project'),
 
+    path('contact/', contact, name='contact'),
     path('', hello_world, name='base'),
 
 ]

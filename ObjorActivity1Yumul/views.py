@@ -9,3 +9,8 @@ def main(request):
 
 def project(request):
     return render(request, 'project.html')
+
+def contact(request):
+    if request.method == 'POST':
+        print(request.POST)
+    return render(request, 'contact.html')

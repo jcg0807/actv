@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<div class="row">
+    <div class="col-sm-6 col-12">
+        <form method="post">
+            {% csrf_token %}
+            <input type="text" class="form-control" placeholder="lagyu mu" name="full name">
+            <input type="email" class="form-control" placeholder="email mu" name="Email">
+            <textarea class="form-control" placeholder="Concerns Here" name="Concern"></textarea>
+
+            <button type="submit" class="btn btn-primary">Submit<</button>
+        </form>
+    </div>
+</div>
+
+<button onclick="history.back()">Go Back</button>
+
+</body>
+</html>
